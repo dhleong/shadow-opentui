@@ -1,20 +1,24 @@
 {
   "name": "opentui-test",
-  "module": "src/index.tsx",
+  "module": "resources/cli.js",
   "type": "module",
   "private": true,
   "scripts": {
-    "dev": "bun run --watch src/index.tsx"
+    "cli:js": "bun run --watch src/index.tsx",
+    "cli": "bun run resources/cli.js",
+    "dev": "bun shadow-cljs watch :cli"
   },
   "devDependencies": {
     "@types/bun": "latest"
   },
   "peerDependencies": {
-    "typescript": "^5"
+    "typescript": "^5.9.2"
   },
   "dependencies": {
     "@opentui/core": "^0.1.60",
     "@opentui/react": "^0.1.60",
-    "react": "^19.1.1"
+    "react": "^19.2.3",
+    "shadow-cljs": "^3.3.4",
+    "ws": "^8.18.3"
   }
 }
